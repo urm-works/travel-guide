@@ -1,4 +1,4 @@
-const CACHE='travel-guide-mxvjxkea';
+const CACHE='travel-guide-my3vx787';
 const SHELL=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const SLOW_NETWORK_MS=3500;
 const HOME=new URL('./',self.location).pathname;
